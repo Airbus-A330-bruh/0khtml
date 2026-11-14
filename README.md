@@ -6,7 +6,7 @@
 - credit to https://github.com/nautilus-os/GUST for ideas 
 # 0k HTML
 
-**A standalone HTML-based web proxy designed to operate directly from `file://`.**
+**A Modified version of 0k, for the purpose of designing an HTML-based web proxy that operates directly from `file://`.**
 
 ## Overview
 
