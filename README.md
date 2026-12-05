@@ -1,5 +1,5 @@
 
-- HEAVILY modified Version of 0k
+
   # The original 0k repo by abndnce can be found here: https://github.com/abndnce/0k
 - Made by Claude, with
   code stability checks and tests performed by myself
@@ -7,7 +7,7 @@
 - credit to https://github.com/MercuryWorkshop/scramjet for the underlying engine
 # 0k HTML
 
-**A Modified version of 0k, for the purpose of designing an HTML-based web proxy that operates directly from `file://`.**
+**A Heavily Modified version of 0k, designed operate directly from `file://`.**
 
 ## Overview
 
@@ -52,44 +52,18 @@ CSSOM operations, including `insertRule()`, `replace()`, `replaceSync()`, and `s
 
 ## Networking
 
-The virtual networking layer aims to reproduce functionality normally associated with service-worker-based proxies.
-
-Supported or targeted interfaces include:
-
-- Fetch
-- XMLHttpRequest
-- WebSocket
-- EventSource
-- Workers
-
-Requests are routed through the virtual networking layer and parent controller rather than relying exclusively on native browser networking.
+Preserves the original system from 0k, including the pulsar relay. https://github.com/abndnce/pulsar
 
 ## Why `file://`?
 
-Conventional browser proxies generally depend on HTTP(S) origins and service workers for request interception.
-
-0k takes a different approach: it implements much of the required interception functionality directly in JavaScript.
-
-This avoids depending on service-worker registration while introducing additional compatibility challenges involving browser security, origin virtualization, resource loading, and dynamic execution contexts.
-
-**Importantly, 0k does not turn a local document into a genuine HTTPS origin.** It virtualizes selected browser behaviors while operating within the restrictions of the local-file environment.
+`file://` URLs work offline across most environments without requiring web hosting or relying on external links that can break. Users simply open the local file directly.
 
 ## Development Goals
+Improve general site compatibility by bypassing CORS and other things blocked by chrome - In progress
+Achieve compatibility with unity games - Partly implemented, further implementation impossible due to chrome restrictions
+Video playback - Working
+Service Worker system - working (unreleased)
 
-The primary engineering objectives are:
-
-- Eliminate native resource-loading leaks.
-- Improve URL resolution and rewriting accuracy.
-- Ensure deferred resources are reliably restored.
-- Expand HTML, CSS, SVG, and JavaScript interception coverage.
-- Improve Fetch, XHR, and streaming compatibility.
-- Support dynamic imports and worker execution.
-- Preserve website behavior through origin and API virtualization.
-- Improve compatibility with modern, complex websites.
 
 ## Project Status
-
-0k is experimental and actively developed. Individual interception mechanisms and networking features require continued testing.
-Individual sites are also receiving patches as well.
-
-**The ultimate goal is a self-contained HTML proxy runtime capable of reproducing as much as possible of the functionality of conventional web proxies, such as Scramjet, while running directly from `file://`.**
+Actively developed, tested, optimized, and  patched for further compatibility. 
