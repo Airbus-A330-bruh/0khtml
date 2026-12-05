@@ -3,7 +3,8 @@
   # The original 0k repo by abndnce can be found here: https://github.com/abndnce/0k
 - Made by Claude, with
   code stability checks and tests performed by myself
-- credit to https://github.com/nautilus-os/GUST for ideas 
+- credit to https://github.com/nautilus-os/GUST for ideas, check it out its pretty cool
+- credit to https://github.com/MercuryWorkshop/scramjet for the underlying engine
 # 0k HTML
 
 **A Modified version of 0k, for the purpose of designing an HTML-based web proxy that operates directly from `file://`.**
